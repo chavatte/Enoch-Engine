@@ -58,9 +58,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/client-s3@npm:^3.1194.0":
-  version: 3.1194.0
-  resolution: "@aws-sdk/client-s3@npm:3.1194.0"
+"@aws-sdk/client-s3@npm:^3.1195.0":
+  version: 3.1195.0
+  resolution: "@aws-sdk/client-s3@npm:3.1195.0"
   dependencies:
     "@aws-sdk/checksums": "npm:^3.1003.0"
     "@aws-sdk/core": "npm:^3.982.2"
@@ -73,7 +73,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/69fde56f50d051d109b970f5e116f8ed41ba5007ff20cc379a735d51dbfdd835387286edd2f8a126de3067b00de35980576e204c716312b460632d5f5e80a25b
+  checksum: 10c0/1c0b4aad937f2057d0669ab3aed7e5b3dcc3a718e097fc44dfbb7b21087bdf8db6bbcc91add11ee4f63a1c0e2f7f52aba32b57ee4abfd1470d54a6a96b458295
   languageName: node
   linkType: hard
 
@@ -1521,7 +1521,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "enoch-engine@workspace:."
   dependencies:
-    "@aws-sdk/client-s3": "npm:^3.1194.0"
+    "@aws-sdk/client-s3": "npm:^3.1195.0"
     "@dotenvx/dotenvx": "npm:^2.38.2"
     "@vitest/ui": "npm:^5.1.2"
     bcrypt: "npm:^6.0.0"
@@ -1541,7 +1541,7 @@ __metadata:
     lint-staged: "npm:^17.7.1"
     morgan: "npm:^1.12.1"
     multer: "npm:^2.5.0"
-    nodemailer: "npm:^10.6.10"
+    nodemailer: "npm:^11.0.1"
     nodemon: "npm:^3.1.14"
     openapi-types: "npm:^13.1.1"
     pg: "npm:^8.23.1"
@@ -2736,10 +2736,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:^10.6.10":
-  version: 10.6.10
-  resolution: "nodemailer@npm:10.6.10"
-  checksum: 10c0/ae9cc41dffb29615d6ba94500deb4d2625697b2295e066f64b4736e2e7536eca39b0cd1b5559d7ed1bc042a23aa87bd1f77bbc885a041afaad902fea1b61cbd0
+"nodemailer@npm:^11.0.1":
+  version: 11.0.1
+  resolution: "nodemailer@npm:11.0.1"
+  checksum: 10c0/1b54ff1c5abb949bd111932449a93f4f9d43fa823ad1733389d636fcdaeb5a8ce2866976d0a3f974ce2bddf34260020fa05f9868fa81e885ce4dff3d3463587b
   languageName: node
   linkType: hard
 
